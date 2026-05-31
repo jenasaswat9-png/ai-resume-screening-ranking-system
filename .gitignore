@@ -91,10 +91,10 @@ data/processed/*.json
 data/processed/*.pkl
 
 # Model artifacts (generated, not committed)
-artifacts/*.pkl
-artifacts/*.joblib
-artifacts/*.json
-!artifacts/.gitkeep
+# artifacts/*.pkl
+# artifacts/*.joblib
+# artifacts/*.json
+# !artifacts/.gitkeep
 
 # Report figures (generated)
 reports/figures/*.png

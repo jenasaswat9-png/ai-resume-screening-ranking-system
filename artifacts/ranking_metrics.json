@@ -1,0 +1,42 @@
+{
+  "latency": {
+    "tfidf_only": {
+      "mean_ms": 1067.04,
+      "std_ms": 148.6
+    },
+    "tfidf_skill": {
+      "mean_ms": 3051.9,
+      "std_ms": 188.28
+    },
+    "full": {
+      "mean_ms": 7130.42,
+      "std_ms": 421.7
+    }
+  },
+  "top5_accuracy": {
+    "tfidf_only": {
+      "Information-Technology": 0.4,
+      "Engineering": 0.4,
+      "HR": 0.8,
+      "Sales": 0.2,
+      "Finance": 0.6,
+      "Arts": 0.2
+    },
+    "tfidf_skill": {
+      "Information-Technology": 0.2,
+      "Engineering": 0.2,
+      "HR": 0.8,
+      "Sales": 0.0,
+      "Finance": 0.6,
+      "Arts": 0.2
+    },
+    "full": {
+      "Information-Technology": 0.6,
+      "Engineering": 0.6,
+      "HR": 1.0,
+      "Sales": 0.6,
+      "Finance": 0.8,
+      "Arts": 0.0
+    }
+  }
+}
