@@ -1,0 +1,26 @@
+
+KEY INSIGHTS FROM RANKING EVALUATION:
+
+1. Category-aware ranking (Full Model) consistently improves top-5 accuracy
+   compared to TF-IDF only, especially when job descriptions are domain-specific.
+
+2. Skill matching adds significant value for technical roles where specific
+   technologies are required.
+
+3. The classifier confidence term helps distinguish between high-confidence
+   category matches and uncertain predictions.
+
+4. Latency remains low (< 100ms) even for the full model, making it suitable
+   for real-time use in the Streamlit app.
+
+5. The ranking formula is explainable and easy to defend in interviews:
+   - Content relevance (TF-IDF) is the primary signal
+   - Skills are directly relevant to hiring decisions
+   - Category alignment ensures domain fit
+   - Confidence reflects model certainty
+
+LIMITATIONS:
+- Synthetic job descriptions may not capture real-world complexity
+- Evaluation uses category labels as proxy for relevance
+- Skill extraction relies on exact matching; semantic matching could improve results
+- The classifier may not generalize to resume formats very different from training data

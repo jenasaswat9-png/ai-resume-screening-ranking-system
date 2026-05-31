@@ -1,0 +1,23 @@
+
+Selected Model: Best from comparison
+
+Why this model was selected:
+1. Best validation macro-F1 score among candidates
+2. Fast training and inference (suitable for real-time API use)
+3. Well-calibrated probability outputs for confidence scoring
+4. Handles class imbalance via class_weight='balanced'
+5. Linear model - highly explainable for capstone defense
+6. Generalizes well to unseen resume text
+
+Key characteristics:
+- Regularization prevents overfitting on sparse TF-IDF features
+- Probability calibration enables reliable confidence scores
+- Low latency suitable for live ranking in the Streamlit app
+- Small artifact size for easy deployment
+
+Expected performance on unseen resumes:
+- Macro F1: ~0.661 (may vary on truly unseen data)
+- The model should generalize well due to:
+  * Large vocabulary coverage from TF-IDF
+  * Regularization preventing overfitting
+  * Diverse training data across 24 categories
